@@ -1,0 +1,35 @@
+.grid-container {
+    display: grid;
+    gap: 15px; 
+    padding: 15px;
+}
+
+.columna {
+    background-color: #d1e7dd; 
+    padding: 20px;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #000000;
+    border: 2px solid red;
+    border-radius: 8px;
+    color: white;
+}
+
+@media (min-width: 992px) {
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
